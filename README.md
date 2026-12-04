@@ -35,9 +35,9 @@
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C930%20hrs%2033%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C941%20hrs%2051%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-665%20hrs%205%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-671%20hrs%2043%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
@@ -53,44 +53,44 @@
 
 ```text
 💬 Programming Languages: 
-Dart                     14 hrs 14 mins      █████████████░░░░░░░░░░░░   53.98 % 
-Markdown                 7 hrs               ███████░░░░░░░░░░░░░░░░░░   26.54 % 
-Go                       1 hr                █░░░░░░░░░░░░░░░░░░░░░░░░   03.84 % 
-Text                     51 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.25 % 
-Other                    41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.64 % 
+Dart                     20 hrs 12 mins      ████████████████░░░░░░░░░   62.96 % 
+Markdown                 6 hrs 12 mins       █████░░░░░░░░░░░░░░░░░░░░   19.36 % 
+Go                       1 hr 16 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.95 % 
+Other                    1 hr 9 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.60 % 
+Text                     53 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.79 % 
 
 🔥 Editors: 
-Claude Code              16 hrs 52 mins      ████████████████░░░░░░░░░   63.97 % 
-Neovim                   8 hrs 59 mins       █████████░░░░░░░░░░░░░░░░   34.10 % 
-Android Studio           28 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.83 % 
-OpenCode                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
-Codex CLI                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
+Claude Code              17 hrs 6 mins       █████████████░░░░░░░░░░░░   53.30 % 
+Neovim                   14 hrs 16 mins      ███████████░░░░░░░░░░░░░░   44.48 % 
+Android Studio           30 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.60 % 
+Codex CLI                10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
+OpenCode                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 18 hrs 33 mins (70.38%)
+⏱ AI Coding Time: 19 hrs 22 mins (60.38%)
 
-✍️ 26,379 lines written by AI, 2,186 lines written by hand (92.35% AI-written)
+✍️ 37,292 lines written by AI, 5,887 lines written by hand (86.37% AI-written)
 
-🔤 11,585,611 Input Tokens, 1,787,001 Output Tokens
+🔤 13,744,031 Input Tokens, 2,229,575 Output Tokens
 
-💵 $135.29 Estimated AI Cost This Week
+💵 $151.17 Estimated AI Cost This Week
 
-🧠 55 AI Sessions, 311 AI Prompts
+🧠 82 AI Sessions, 262 AI Prompts
 
-Opus                     998 lines           █████████████████████████   100.00 % 
-DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     369 lines           █████████████████████████   100.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 92.35% of written lines came from AI
-📚 Verbose Prompter — average 2,379 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 9.99% of changed lines were hand-edited
+🤖 AI-Driven — 86.37% of written lines came from AI
+📚 Verbose Prompter — average 3,158 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
+🚀 High AI Trust — 17.37% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Dart** 
@@ -106,7 +106,7 @@ Rust                     3 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 03/12/2026 18:37:52 UTC
+ Last Updated on 04/12/2026 23:40:33 UTC
 <!--END_SECTION:waka-->
 
 <img align="center" src="https://user-images.githubusercontent.com/74038190/212744287-14f66c13-5458-40dc-9244-8ff533fc8f4a.gif" alt="anugrahsputra" />
