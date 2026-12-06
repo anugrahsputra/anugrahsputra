@@ -35,17 +35,17 @@
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C946%20hrs%2042%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C947%20hrs%2012%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-674%20hrs%2013%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-674%20hrs%2018%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
 🌞 Morning                585 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.81 % 
-🌆 Daytime                898 commits         █████░░░░░░░░░░░░░░░░░░░░   18.13 % 
+🌆 Daytime                899 commits         █████░░░░░░░░░░░░░░░░░░░░   18.15 % 
 🌃 Evening                1491 commits        ████████░░░░░░░░░░░░░░░░░   30.10 % 
-🌙 Night                  1979 commits        ██████████░░░░░░░░░░░░░░░   39.96 % 
+🌙 Night                  1979 commits        ██████████░░░░░░░░░░░░░░░   39.95 % 
 ```
 
 
@@ -53,32 +53,32 @@
 
 ```text
 💬 Programming Languages: 
-Dart                     20 hrs 5 mins       ███████████████░░░░░░░░░░   61.98 % 
-Markdown                 6 hrs 12 mins       █████░░░░░░░░░░░░░░░░░░░░   19.16 % 
-Go                       1 hr 46 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.45 % 
-Other                    1 hr 5 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.36 % 
-Text                     53 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.76 % 
+Dart                     17 hrs 53 mins      ██████████████░░░░░░░░░░░   57.56 % 
+Markdown                 6 hrs 12 mins       █████░░░░░░░░░░░░░░░░░░░░   19.99 % 
+Go                       2 hrs 28 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.98 % 
+Other                    1 hr 12 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.87 % 
+Text                     53 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.88 % 
 
 🔥 Editors: 
-Claude Code              17 hrs 3 mins       █████████████░░░░░░░░░░░░   52.62 % 
-Neovim                   14 hrs 39 mins      ███████████░░░░░░░░░░░░░░   45.18 % 
-Android Studio           30 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.59 % 
-Codex CLI                10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 % 
+Claude Code              17 hrs              ██████████████░░░░░░░░░░░   54.69 % 
+Neovim                   13 hrs 22 mins      ███████████░░░░░░░░░░░░░░   43.01 % 
+Android Studio           30 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.65 % 
+Codex CLI                10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.55 % 
 OpenCode                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 19 hrs 20 mins (59.63%)
+⏱ AI Coding Time: 19 hrs 15 mins (61.95%)
 
-✍️ 37,292 lines written by AI, 5,977 lines written by hand (86.19% AI-written)
+✍️ 37,292 lines written by AI, 4,934 lines written by hand (88.32% AI-written)
 
-🔤 13,836,499 Input Tokens, 2,232,171 Output Tokens
+🔤 13,707,755 Input Tokens, 2,226,590 Output Tokens
 
-💵 $151.66 Estimated AI Cost This Week
+💵 $150.81 Estimated AI Cost This Week
 
-🧠 82 AI Sessions, 263 AI Prompts
+🧠 80 AI Sessions, 260 AI Prompts
 
 Opus                     369 lines           █████████████████████████   100.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
@@ -87,10 +87,10 @@ Haiku                    0 lines             ░░░░░░░░░░░�
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 86.19% of written lines came from AI
-📚 Verbose Prompter — average 3,155 characters per prompt
+🤖 AI-Driven — 88.32% of written lines came from AI
+📚 Verbose Prompter — average 3,142 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 17.58% of changed lines were hand-edited
+🚀 High AI Trust — 15.1% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Dart** 
@@ -106,7 +106,7 @@ Rust                     3 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 05/12/2026 22:57:36 UTC
+ Last Updated on 06/12/2026 23:05:24 UTC
 <!--END_SECTION:waka-->
 
 <img align="center" src="https://user-images.githubusercontent.com/74038190/212744287-14f66c13-5458-40dc-9244-8ff533fc8f4a.gif" alt="anugrahsputra" />
