@@ -35,17 +35,17 @@
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C978%20hrs%2040%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C979%20hrs-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-699%20hrs%2046%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-700%20hrs%207%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                588 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.76 % 
-🌆 Daytime                900 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.99 % 
-🌃 Evening                1494 commits        ███████░░░░░░░░░░░░░░░░░░   29.87 % 
-🌙 Night                  2020 commits        ██████████░░░░░░░░░░░░░░░   40.38 % 
+🌞 Morning                603 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.22 % 
+🌆 Daytime                980 commits         █████░░░░░░░░░░░░░░░░░░░░   18.23 % 
+🌃 Evening                1579 commits        ███████░░░░░░░░░░░░░░░░░░   29.37 % 
+🌙 Night                  2214 commits        ██████████░░░░░░░░░░░░░░░   41.18 % 
 ```
 
 
@@ -53,58 +53,58 @@
 
 ```text
 💬 Programming Languages: 
-Dart                     17 hrs 11 mins      █████████████░░░░░░░░░░░░   51.25 % 
-Markdown                 10 hrs 38 mins      ████████░░░░░░░░░░░░░░░░░   31.75 % 
-Other                    1 hr 24 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.20 % 
-Go                       45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.24 % 
-Text                     43 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.16 % 
+Dart                     20 hrs 28 mins      ██████████████░░░░░░░░░░░   54.99 % 
+Markdown                 11 hrs 50 mins      ████████░░░░░░░░░░░░░░░░░   31.80 % 
+Other                    1 hr 14 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.35 % 
+Text                     46 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.07 % 
+JSON                     37 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.66 % 
 
 🔥 Editors: 
-Claude Code              23 hrs 10 mins      █████████████████░░░░░░░░   69.09 % 
-Neovim                   10 hrs 14 mins      ████████░░░░░░░░░░░░░░░░░   30.56 % 
-OpenCode                 6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.34 % 
+Claude Code              26 hrs 18 mins      ██████████████████░░░░░░░   70.63 % 
+Neovim                   10 hrs 49 mins      ███████░░░░░░░░░░░░░░░░░░   29.05 % 
+OpenCode                 6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.31 % 
 Android Studio           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 26 hrs 6 mins (77.85%)
+⏱ AI Coding Time: 29 hrs 21 mins (78.82%)
 
-✍️ 35,127 lines written by AI, 1,989 lines written by hand (94.64% AI-written)
+✍️ 37,652 lines written by AI, 2,022 lines written by hand (94.9% AI-written)
 
-🔤 20,473,471 Input Tokens, 3,679,137 Output Tokens
+🔤 21,892,628 Input Tokens, 3,911,197 Output Tokens
 
-💵 $251.48 Estimated AI Cost This Week
+💵 $273.05 Estimated AI Cost This Week
 
-🧠 132 AI Sessions, 383 AI Prompts
+🧠 140 AI Sessions, 433 AI Prompts
 
-Opus                     4,052 lines         █████████████████░░░░░░░░   68.42 % 
-Sonnet                   1,870 lines         ████████░░░░░░░░░░░░░░░░░   31.58 % 
+Opus                     7,052 lines         ████████████████████░░░░░   78.90 % 
+Sonnet                   1,886 lines         █████░░░░░░░░░░░░░░░░░░░░   21.10 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 94.64% of written lines came from AI
-📚 Verbose Prompter — average 5,939 characters per prompt
+🤖 AI-Driven — 94.9% of written lines came from AI
+📚 Verbose Prompter — average 5,908 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 7.33% of changed lines were hand-edited
+🚀 High AI Trust — 6.42% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Dart** 
 
 ```text
-Dart                     38 repos            ████████░░░░░░░░░░░░░░░░░   33.33 % 
-Go                       16 repos            ████░░░░░░░░░░░░░░░░░░░░░   14.04 % 
-JavaScript               6 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.26 % 
-TypeScript               4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.51 % 
-Rust                     3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.63 % 
+Dart                     38 repos            ████████░░░░░░░░░░░░░░░░░   33.04 % 
+Go                       17 repos            ████░░░░░░░░░░░░░░░░░░░░░   14.78 % 
+JavaScript               6 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.22 % 
+TypeScript               4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.48 % 
+Rust                     3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.61 % 
 ```
 
 
 
 
- Last Updated on 13/12/2026 06:45:05 UTC
+ Last Updated on 14/12/2026 06:56:10 UTC
 <!--END_SECTION:waka-->
 
 <img align="center" src="https://user-images.githubusercontent.com/74038190/212744287-14f66c13-5458-40dc-9244-8ff533fc8f4a.gif" alt="anugrahsputra" />
