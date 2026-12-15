@@ -35,9 +35,9 @@
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C979%20hrs-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C983%20hrs%2041%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-700%20hrs%207%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-703%20hrs%2026%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
@@ -53,42 +53,44 @@
 
 ```text
 💬 Programming Languages: 
-Dart                     20 hrs 28 mins      ██████████████░░░░░░░░░░░   54.99 % 
-Markdown                 11 hrs 50 mins      ████████░░░░░░░░░░░░░░░░░   31.80 % 
-Other                    1 hr 14 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.35 % 
-Text                     46 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.07 % 
-JSON                     37 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.66 % 
+Dart                     19 hrs 51 mins      ████████████░░░░░░░░░░░░░   48.70 % 
+Markdown                 14 hrs 36 mins      █████████░░░░░░░░░░░░░░░░   35.80 % 
+Other                    1 hr 57 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.79 % 
+Text                     59 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.41 % 
+JSON                     31 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.27 % 
 
 🔥 Editors: 
-Claude Code              26 hrs 18 mins      ██████████████████░░░░░░░   70.63 % 
-Neovim                   10 hrs 49 mins      ███████░░░░░░░░░░░░░░░░░░   29.05 % 
-OpenCode                 6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.31 % 
+Claude Code              30 hrs 57 mins      ███████████████████░░░░░░   75.92 % 
+Neovim                   9 hrs 41 mins       ██████░░░░░░░░░░░░░░░░░░░   23.77 % 
+OpenCode                 7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 % 
 Android Studio           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
+Unknown Editor           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 29 hrs 21 mins (78.82%)
+⏱ AI Coding Time: 34 hrs 8 mins (83.72%)
 
-✍️ 37,652 lines written by AI, 2,022 lines written by hand (94.9% AI-written)
+✍️ 38,775 lines written by AI, 2,293 lines written by hand (94.42% AI-written)
 
-🔤 21,892,628 Input Tokens, 3,911,197 Output Tokens
+🔤 26,074,066 Input Tokens, 4,557,477 Output Tokens
 
-💵 $273.05 Estimated AI Cost This Week
+💵 $322.20 Estimated AI Cost This Week
 
-🧠 140 AI Sessions, 433 AI Prompts
+🧠 153 AI Sessions, 549 AI Prompts
 
-Opus                     7,052 lines         ████████████████████░░░░░   78.90 % 
-Sonnet                   1,886 lines         █████░░░░░░░░░░░░░░░░░░░░   21.10 % 
+Opus                     10,871 lines        ███████████████████░░░░░░   77.58 % 
+Sonnet                   3,141 lines         ██████░░░░░░░░░░░░░░░░░░░   22.42 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 94.9% of written lines came from AI
-📚 Verbose Prompter — average 5,908 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 6.42% of changed lines were hand-edited
+🤖 AI-Driven — 94.42% of written lines came from AI
+📚 Verbose Prompter — average 7,507 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🚀 High AI Trust — 6.18% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Dart** 
@@ -104,7 +106,7 @@ Rust                     3 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 14/12/2026 06:56:10 UTC
+ Last Updated on 15/12/2026 13:10:28 UTC
 <!--END_SECTION:waka-->
 
 <img align="center" src="https://user-images.githubusercontent.com/74038190/212744287-14f66c13-5458-40dc-9244-8ff533fc8f4a.gif" alt="anugrahsputra" />
