@@ -53,41 +53,41 @@
 
 ```text
 💬 Programming Languages: 
-Markdown                 10 hrs              █████████░░░░░░░░░░░░░░░░   34.01 % 
-Dart                     8 hrs 18 mins       ███████░░░░░░░░░░░░░░░░░░   28.22 % 
-Other                    5 hrs 31 mins       █████░░░░░░░░░░░░░░░░░░░░   18.79 % 
-Go                       1 hr 48 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.12 % 
-XML                      55 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.15 % 
+Markdown                 5 hrs 52 mins       ███████░░░░░░░░░░░░░░░░░░   29.01 % 
+Other                    4 hrs 59 mins       ██████░░░░░░░░░░░░░░░░░░░   24.59 % 
+Dart                     4 hrs 38 mins       ██████░░░░░░░░░░░░░░░░░░░   22.92 % 
+Go                       1 hr 48 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.88 % 
+XML                      55 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.57 % 
 
 🔥 Editors: 
-Claude Code              25 hrs 9 mins       █████████████████████░░░░   85.49 % 
-Neovim                   4 hrs 2 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.72 % 
-OpenCode                 13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.79 % 
+Claude Code              16 hrs 32 mins      ████████████████████░░░░░   81.54 % 
+Neovim                   3 hrs 44 mins       █████░░░░░░░░░░░░░░░░░░░░   18.46 % 
+Android Studio           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 26 hrs 15 mins (89.23%)
+⏱ AI Coding Time: 17 hrs 17 mins (85.29%)
 
-✍️ 10,643 lines written by AI, 604 lines written by hand (94.63% AI-written)
+✍️ 7,586 lines written by AI, 521 lines written by hand (93.57% AI-written)
 
-🔤 14,266,339 Input Tokens, 2,384,762 Output Tokens
+🔤 9,650,905 Input Tokens, 1,521,990 Output Tokens
 
-💵 $188.51 Estimated AI Cost This Week
+💵 $117.87 Estimated AI Cost This Week
 
-🧠 91 AI Sessions, 444 AI Prompts
+🧠 55 AI Sessions, 300 AI Prompts
 
-Opus                     11,538 lines        ███████████████████████░░   90.01 % 
-Sonnet                   1,130 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   08.82 % 
-Haiku                    150 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.17 % 
+Opus                     7,028 lines         ██████████████████████░░░   87.83 % 
+Sonnet                   974 lines           ███░░░░░░░░░░░░░░░░░░░░░░   12.17 % 
+Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 94.63% of written lines came from AI
-📚 Verbose Prompter — average 2,582 characters per prompt
+🤖 AI-Driven — 93.57% of written lines came from AI
+📚 Verbose Prompter — average 2,411 characters per prompt
 🔁 Iterative Prompter — average 5 prompts per session
-🚀 High AI Trust — 5.93% of changed lines were hand-edited
+🚀 High AI Trust — 7.86% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Dart** 
@@ -103,7 +103,7 @@ Rust                     3 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 22/12/2026 21:49:20 UTC
+ Last Updated on 23/12/2026 21:47:18 UTC
 <!--END_SECTION:waka-->
 
 <img align="center" src="https://user-images.githubusercontent.com/74038190/212744287-14f66c13-5458-40dc-9244-8ff533fc8f4a.gif" alt="anugrahsputra" />
