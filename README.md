@@ -42,8 +42,8 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                648 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.52 % 
-🌆 Daytime                1019 commits        █████░░░░░░░░░░░░░░░░░░░░   18.11 % 
+🌞 Morning                648 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.51 % 
+🌆 Daytime                1020 commits        █████░░░░░░░░░░░░░░░░░░░░   18.12 % 
 🌃 Evening                1651 commits        ███████░░░░░░░░░░░░░░░░░░   29.34 % 
 🌙 Night                  2309 commits        ██████████░░░░░░░░░░░░░░░   41.03 % 
 ```
@@ -53,41 +53,44 @@
 
 ```text
 💬 Programming Languages: 
-Markdown                 5 hrs 52 mins       ███████░░░░░░░░░░░░░░░░░░   29.01 % 
-Other                    4 hrs 59 mins       ██████░░░░░░░░░░░░░░░░░░░   24.59 % 
-Dart                     4 hrs 38 mins       ██████░░░░░░░░░░░░░░░░░░░   22.92 % 
-Go                       1 hr 48 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.88 % 
-XML                      55 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.57 % 
+Markdown                 7 hrs 5 mins        ████████░░░░░░░░░░░░░░░░░   33.28 % 
+Dart                     5 hrs 9 mins        ██████░░░░░░░░░░░░░░░░░░░   24.21 % 
+Other                    3 hrs 7 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.69 % 
+Go                       1 hr 49 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.57 % 
+Text                     1 hr 22 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.48 % 
 
 🔥 Editors: 
-Claude Code              16 hrs 32 mins      ████████████████████░░░░░   81.54 % 
-Neovim                   3 hrs 44 mins       █████░░░░░░░░░░░░░░░░░░░░   18.46 % 
-Android Studio           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Claude Code              17 hrs 43 mins      █████████████████████░░░░   83.26 % 
+Neovim                   3 hrs 32 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.61 % 
+Antigravity              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
+Codex CLI                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
+OpenCode                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 17 hrs 17 mins (85.29%)
+⏱ AI Coding Time: 18 hrs 28 mins (86.75%)
 
-✍️ 7,586 lines written by AI, 521 lines written by hand (93.57% AI-written)
+✍️ 5,695 lines written by AI, 432 lines written by hand (92.95% AI-written)
 
-🔤 9,650,905 Input Tokens, 1,521,990 Output Tokens
+🔤 12,698,988 Input Tokens, 1,996,671 Output Tokens
 
-💵 $117.87 Estimated AI Cost This Week
+💵 $127.65 Estimated AI Cost This Week
 
-🧠 55 AI Sessions, 300 AI Prompts
+🧠 94 AI Sessions, 358 AI Prompts
 
-Opus                     7,028 lines         ██████████████████████░░░   87.83 % 
-Sonnet                   974 lines           ███░░░░░░░░░░░░░░░░░░░░░░   12.17 % 
-Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     4,344 lines         ██████████████████░░░░░░░   72.09 % 
+Sonnet                   1,672 lines         ███████░░░░░░░░░░░░░░░░░░   27.75 % 
+GPT                      10 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 % 
+DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+MiMo                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 93.57% of written lines came from AI
-📚 Verbose Prompter — average 2,411 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
-🚀 High AI Trust — 7.86% of changed lines were hand-edited
+🤖 AI-Driven — 92.95% of written lines came from AI
+📚 Verbose Prompter — average 3,663 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🚀 High AI Trust — 8.66% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Dart** 
@@ -103,7 +106,7 @@ Rust                     3 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 23/12/2026 21:47:18 UTC
+ Last Updated on 24/12/2026 21:48:30 UTC
 <!--END_SECTION:waka-->
 
 <img align="center" src="https://user-images.githubusercontent.com/74038190/212744287-14f66c13-5458-40dc-9244-8ff533fc8f4a.gif" alt="anugrahsputra" />
