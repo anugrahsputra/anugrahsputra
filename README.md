@@ -42,10 +42,10 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                648 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.51 % 
-🌆 Daytime                1020 commits        █████░░░░░░░░░░░░░░░░░░░░   18.12 % 
-🌃 Evening                1651 commits        ███████░░░░░░░░░░░░░░░░░░   29.33 % 
-🌙 Night                  2310 commits        ██████████░░░░░░░░░░░░░░░   41.04 % 
+🌞 Morning                648 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.46 % 
+🌆 Daytime                1021 commits        █████░░░░░░░░░░░░░░░░░░░░   18.05 % 
+🌃 Evening                1674 commits        ███████░░░░░░░░░░░░░░░░░░   29.60 % 
+🌙 Night                  2313 commits        ██████████░░░░░░░░░░░░░░░   40.89 % 
 ```
 
 
@@ -53,16 +53,16 @@
 
 ```text
 💬 Programming Languages: 
-Markdown                 5 hrs 4 mins        ████████░░░░░░░░░░░░░░░░░   32.30 % 
-Dart                     3 hrs 56 mins       ██████░░░░░░░░░░░░░░░░░░░   25.14 % 
-Other                    2 hrs 23 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.24 % 
-Go                       1 hr 49 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.62 % 
-Text                     1 hr 22 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.78 % 
+Markdown                 5 hrs 46 mins       █████████░░░░░░░░░░░░░░░░   35.92 % 
+Dart                     3 hrs 18 mins       █████░░░░░░░░░░░░░░░░░░░░   20.59 % 
+Go                       1 hr 47 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.15 % 
+Other                    1 hr 45 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.96 % 
+Text                     1 hr 28 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.14 % 
 
 🔥 Editors: 
-Claude Code              12 hrs 31 mins      ████████████████████░░░░░   79.75 % 
-Neovim                   3 hrs 9 mins        █████░░░░░░░░░░░░░░░░░░░░   20.07 % 
-Antigravity              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 % 
+Claude Code              13 hrs 16 mins      █████████████████████░░░░   82.55 % 
+Neovim                   2 hrs 46 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.28 % 
+Antigravity              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
 Codex CLI                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 OpenCode                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 ```
@@ -70,43 +70,43 @@ OpenCode                 0 secs              ░░░░░░░░░░░�
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 12 hrs 54 mins (82.19%)
+⏱ AI Coding Time: 13 hrs 37 mins (84.78%)
 
-✍️ 2,987 lines written by AI, 432 lines written by hand (87.36% AI-written)
+✍️ 4,163 lines written by AI, 460 lines written by hand (90.05% AI-written)
 
-🔤 9,488,626 Input Tokens, 1,432,485 Output Tokens
+🔤 11,501,912 Input Tokens, 1,851,708 Output Tokens
 
-💵 $93.83 Estimated AI Cost This Week
+💵 $113.62 Estimated AI Cost This Week
 
-🧠 76 AI Sessions, 273 AI Prompts
+🧠 77 AI Sessions, 292 AI Prompts
 
-Opus                     2,028 lines         ████████████████░░░░░░░░░   65.69 % 
-Sonnet                   1,049 lines         ████████░░░░░░░░░░░░░░░░░   33.98 % 
-GPT                      10 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.32 % 
+Opus                     3,161 lines         ███████████████████░░░░░░   74.91 % 
+Sonnet                   1,049 lines         ██████░░░░░░░░░░░░░░░░░░░   24.86 % 
+GPT                      10 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 MiMo                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 87.36% of written lines came from AI
-📚 Verbose Prompter — average 4,013 characters per prompt
+🤖 AI-Driven — 90.05% of written lines came from AI
+📚 Verbose Prompter — average 5,563 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 15.61% of changed lines were hand-edited
+🚀 High AI Trust — 11.75% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Dart** 
 
 ```text
-Go                       17 repos            ████░░░░░░░░░░░░░░░░░░░░░   14.53 % 
-JavaScript               6 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.13 % 
-Shell                    4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.42 % 
-TypeScript               4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.42 % 
-Rust                     3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.56 % 
+Go                       18 repos            ████░░░░░░░░░░░░░░░░░░░░░   15.13 % 
+JavaScript               6 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.04 % 
+TypeScript               5 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.20 % 
+Shell                    4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.36 % 
+Rust                     3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.52 % 
 ```
 
 
 
 
- Last Updated on 25/12/2026 21:49:38 UTC
+ Last Updated on 26/12/2026 20:38:39 UTC
 <!--END_SECTION:waka-->
 
 <img align="center" src="https://user-images.githubusercontent.com/74038190/212744287-14f66c13-5458-40dc-9244-8ff533fc8f4a.gif" alt="anugrahsputra" />
